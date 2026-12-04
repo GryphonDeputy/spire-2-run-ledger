@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gryphondeputy.github.io/spire-2-run-ledger/sitemap.xml
