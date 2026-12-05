@@ -1,6 +1,6 @@
 # Security
 
-Slay the Spire 2 Run Tracker is a local, offline utility. It does not collect analytics and does not
+Spire 2 Run Ledger is a local, offline utility. It does not collect analytics and does not
 send game data anywhere.
 
 ## Reporting

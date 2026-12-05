@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Slay the Spire 2 Run Tracker banner">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Spire 2 Run Ledger banner">
 <defs>
   <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0" stop-color="#fffdf7"/><stop offset="1" stop-color="#f5efe3"/>
@@ -8,7 +8,7 @@
 <circle cx="1010" cy="160" r="300" fill="#b3543a" fill-opacity=".10"/>
 <circle cx="1130" cy="500" r="190" fill="#75608f" fill-opacity=".12"/>
 <rect x="96" y="118" width="64" height="5" rx="2.5" fill="#b3543a"/>
-<text x="96" y="251" fill="#241f1a" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="82" font-weight="700" letter-spacing="-1">Slay the Spire</text><text x="96" y="349" fill="#241f1a" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="82" font-weight="700" letter-spacing="-1">2 Run Tracker</text>
+<text x="96" y="251" fill="#241f1a" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="82" font-weight="700" letter-spacing="-1">Spire 2</text><text x="96" y="349" fill="#241f1a" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="82" font-weight="700" letter-spacing="-1">Run Ledger</text>
 <text x="96" y="415" fill="#6e645a" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="24">Run history, deck breakdowns and win rates for Spire 2</text>
 <text x="96" y="548" fill="#6e645a" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="17" letter-spacing=".4">Version 1.0.0  ·  Windows</text>
 </svg>
