@@ -10,7 +10,7 @@
 </div>
 
 <div align="center">
-<a href="https://gryphondeputy.github.io/spire-2-run-ledger/"><img src="assets/hero.svg" alt="Spire 2 Run Ledger panel preview" width="920"></a>
+<a href="https://gryphondeputy.github.io/spire-2-run-ledger/"><img src="assets/hero.svg" alt="Spire 2 Run Ledger preview banner" width="920"></a>
 </div>
 
 ## Overview
@@ -75,34 +75,24 @@ That is the full loop. Preferences persist between sessions and nothing has to s
 ## FAQ
 
 <details>
-<summary>Does the tracker read Slay the Spire 2 automatically?</summary>
+<summary>Which Spire 2 Run version does this work with?</summary>
 
-No. You enter each run from the post-run summary: character, ascension, act reached, cards and relics. Everything in the history and statistics views comes from those entries. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.
+The panel is not wired into the Spire 2 Run binaries, so it keeps working across patches. If an update renames quests, items or menus, your old rows stay readable and you simply retype the labels that changed — nothing breaks on its own.
 </details>
 <details>
-<summary>Can I track runs across different characters?</summary>
+<summary>Will Spire 2 Run online protection notice Spire 2 Run Ledger?</summary>
 
-Yes. Every run is tagged with its character, so win rates, deck breakdowns and card stats can be filtered to the Ironclad, the Silent, the Necrobinder or the Regent alone.
+Only offline play is the idea here. The tool never reads game memory, injects into the process or edits Spire 2 Run files; it writes plain data inside its own folder. Systems like BattlEye, EasyAntiCheat or Vanguard see nothing unusual, and on a single-player machine none of them even runs against it.
 </details>
 <details>
-<summary>How does defeat analysis decide what killed the run?</summary>
+<summary>Where are my entries and backups stored?</summary>
 
-It does not guess. You tag the fight or the problem after each loss, and the view groups those tags so repeated causes — one elite, a thin block package — become visible.
+Everything lives in a data folder next to Spire 2 Run Ledger itself, written the moment you type a value. Copy that folder before moving PCs, and after a game update the same files reopen exactly where you left them, with the older entries kept for comparison.
 </details>
 <details>
-<summary>What goes into the CSV export?</summary>
+<summary>Can I export the lists or move them to another PC?</summary>
 
-One row per run, with columns for character, ascension level, act reached, outcome, deck size, relics taken and your defeat tag. Filter the history first and only the filtered runs export.
-</details>
-<details>
-<summary>Does it help with ascension climbing?</summary>
-
-Ascension level is recorded on every run, so you can compare win rates at ascension 5 against ascension 12 and see where the extra difficulty starts costing you attempts. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.
-</details>
-<details>
-<summary>Is the win rate based on all attempts?</summary>
-
-Only on runs you have logged. Abandoned climbs can be marked as such and kept out of the percentage, while still appearing in the history list with their deck. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.
+Yes. The saved rows are plain files in the app folder, and the export view writes them out as a readable text list. Move the folder or the export to the new machine, start the panel there, and it picks the data up from the first launch.
 </details>
 
 ## Disclaimer
